@@ -1,0 +1,21 @@
+Year,Crop,Region,Output (tons),Price per ton ($),Farm Income ($)
+1929,Wheat,Midwest,60000,1.10,66000
+1929,Corn,Midwest,80000,0.70,56000
+1930,Wheat,Midwest,55000,1.00,55000
+1930,Cotton,South,70000,0.15,10500
+1931,Wheat,Midwest,50000,0.90,45000
+1931,Corn,Midwest,75000,0.60,45000
+1932,Wheat,Midwest,45000,0.70,31500
+1932,Cotton,South,65000,0.10,6500
+1933,Wheat,Midwest,50000,0.80,40000
+1933,Corn,Midwest,70000,0.50,35000
+1934,Wheat,Midwest,48000,0.85,40800
+1934,Cotton,South,60000,0.12,7200
+1935,Wheat,Midwest,52000,0.95,49400
+1935,Corn,Midwest,72000,0.65,46800
+1936,Wheat,Midwest,53000,1.05,55650
+1936,Cotton,South,68000,0.18,12240
+1937,Wheat,Midwest,58000,1.15,66700
+1937,Corn,Midwest,78000,0.75,58500
+1938,Wheat,Midwest,56000,1.10,61600
+1938,Cotton,South,72000,0.16,11520
